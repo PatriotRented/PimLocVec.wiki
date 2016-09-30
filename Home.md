@@ -19,7 +19,8 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
                <Compania> = Nome da empresa 
 
-               <Componente> = Nome do produto ou componente utilizado (geralmente leva o nome do projeto no Visual Studio).
+               <Componente> = Nome do produto ou componente utilizado 
+                             (geralmente leva o nome do projeto no Visual Studio).
 
 
         **Nomenclatura de Namespaces**
@@ -35,12 +36,13 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
              Na nomeclatura dos projetos vamos seguir algumas regras: 
 
-                1. Não criar itens dentro de uma Solution com o mesmo nome da Solution porque o VS não saberá  quando 
-estamos nos referindo ao rootnamespaces e poderá gerar erros. 
+                1. Não criar itens dentro de uma Solution com o mesmo nome da Solution 
+                   porque o VS não saberá  quando estamos nos referindo ao rootnamespaces
+                   e poderá gerar erros. 
 
-                2. Os nomes de projetos devem ser criados contendo o prefixo da Empresa (PIM) mais o nome da empresa
- cliente (Patriot) e mais o nome do projeto (Nome do seu projeto):
-<Empresa><Cliente><Projeto> 
+                2. Os nomes de projetos devem ser criados contendo o prefixo da Empresa (PIM) 
+                        mais o nome da empresa cliente (Patriot) e mais 
+                        o nome do projeto (Nome do seu projeto): <Empresa><Cliente><Projeto> 
 
                 o Exemplos:
                     Pim.Patriot.CadVeiculoWeb
@@ -51,9 +53,10 @@ estamos nos referindo ao rootnamespaces e poderá gerar erros.
 
             Devemos seguir as seguintes regras:
 
-              1.  Utilizar notação Pascal Case¹. (primeira letra de cada palavra MAIUSCULA exemplo PedroPauloBonitão assim :P)
+              1. Utilizar notação Pascal Case¹. 
+                  (primeira letra de cada palavra MAIUSCULA exemplo PedroPauloBonitão assim :P)
 
-              2.  Não utilizar prefixos em inicio de nomes principalmente o “C”. 
+              2. Não utilizar prefixos em inicio de nomes principalmente o “C”. 
 
               3. Não criar classes com nomes que possam conflitar com classes do framework .net. 
 
@@ -61,7 +64,6 @@ estamos nos referindo ao rootnamespaces e poderá gerar erros.
 
 
         Bibliografia: https://devluciano.wordpress.com/tag/padroes-de-nomenclaturas-c/
- 
 
 ## Glossário
 
