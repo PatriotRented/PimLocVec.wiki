@@ -35,9 +35,11 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
              Na nomeclatura dos projetos vamos seguir algumas regras: 
 
-                1. Não criar itens dentro de uma Solution com o mesmo nome da Solution porque o VS não saberá  quando estamos nos referindo ao rootnamespaces e poderá gerar erros. 
+                1. Não criar itens dentro de uma Solution com o mesmo nome da Solution porque o VS não saberá  quando 
+estamos nos referindo ao rootnamespaces e poderá gerar erros. 
 
-                2. Os nomes de projetos devem ser criados contendo o prefixo da Empresa (PIM) mais o nome da empresa cliente (Patriot) e mais o nome do projeto (Nome do seu projeto):
+                2. Os nomes de projetos devem ser criados contendo o prefixo da Empresa (PIM) mais o nome da empresa
+ cliente (Patriot) e mais o nome do projeto (Nome do seu projeto):
 <Empresa><Cliente><Projeto> 
 
                 o Exemplos:
@@ -49,7 +51,7 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
             Devemos seguir as seguintes regras:
 
-              1.  Utilizar notação Pascal Case¹. (primeira letra de cada palavra MAIUSCULA exemplo PedroPauloBonitão assim :P
+              1.  Utilizar notação Pascal Case¹. (primeira letra de cada palavra MAIUSCULA exemplo PedroPauloBonitão assim :P)
 
               2.  Não utilizar prefixos em inicio de nomes principalmente o “C”. 
 
@@ -59,8 +61,7 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
 
         Bibliografia: https://devluciano.wordpress.com/tag/padroes-de-nomenclaturas-c/
-  
-  * PATERNS
+ 
 
 ## Glossário
 
@@ -76,7 +77,7 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
           Exemplo: backColor
 
-   ### Uppercase
+   ### Uppercase ³
 
           Todas as letras iniciais são maiúsculas, quando separadas. 
 
