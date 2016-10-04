@@ -62,6 +62,8 @@ Não utilizar nomes que conflitam com nomes utilizados no Framework .Net (ver em
 
               4. As classes devem ser declaradas com o nome do objeto que ela representa. 
 
+         **Parâmetros**
+             Os nome de parâmetros devem seguir os seguinte exemplo "_parametroNome"
 
         Bibliografia: https://devluciano.wordpress.com/tag/padroes-de-nomenclaturas-c/
 
