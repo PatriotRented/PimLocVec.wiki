@@ -75,88 +75,29 @@ Tabela de nomenclaturas:
 
 
 
-Objetos (componentes)
+Objetos (componentes) |  Prefixo |  Exemplo
  
-Prefixo
+Form |  frm  | frmFileOpen
  
-Exemplo
- 
+UserControl |  usc  | uscLogin
 
-Form
+TextBox | txt | txtGetText
  
-frm
+Label | lbl | lblTitle
  
-frmFileOpen
+ComboBox | cmb | cmbCity
  
-
-UserControl
+Image | img | imgIcon
  
-usc
+Picturebox |  pic | picHeader
  
-uscLogin
+Grid | grd | grdPrices
  
-
-TextBox
+GridView | grv | grvClients
  
-txt 
+Radio Button | rbt |rbtRequerid
  
-txtGetText
- 
-
-Label
- 
-lbl 
- 
-lblTitle
- 
-
-ComboBox
- 
-cbo
- 
-cboCity
- 
-
-Image
- 
-img 
- 
-imgIcon
- 
-
-Picturebox
- 
-pic 
- 
-picHeader
- 
-
-Grid
- 
-grd 
- 
-grdPrices
- 
-
-GridView
- 
-grv 
- 
-grvClients
- 
-
-Radio Button
- 
-rbt
- 
-rbtRequerid
- 
-
-LinkLabel
- 
-lkl
- 
-lklSite
+LinkLabel| lkl | lklSite
  
 
 CheckBox
